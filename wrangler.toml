@@ -1,0 +1,14 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "biblia-api"
+main = "src/index.ts"
+compatibility_date = "2024-10-22"
+compatibility_flags = ["nodejs_compat"]
+send_metrics = false
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "biblia"
+database_id = "9b2e00d5-3c32-43ae-b672-d045c7920a6a"

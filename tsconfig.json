@@ -1,19 +1,18 @@
 {
   "compilerOptions": {
     "lib": ["ESNext"],
-    "module": "esnext",
-    "target": "esnext",
+    "module": "ESNext",
+    "target": "ESNext",
     "moduleResolution": "bundler",
     "moduleDetection": "force",
     "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
     "strict": true,
     "downlevelIteration": true,
     "skipLibCheck": true,
-    "allowSyntheticDefaultImports": true,
-    "forceConsistentCasingInFileNames": true,
     "noEmit": true,
-    "types": [
-      "bun-types" // add Bun global
-    ]
-  }
+    "noPropertyAccessFromIndexSignature": true,
+    "types": ["@cloudflare/workers-types/2023-07-01"],
+  },
+  "include": ["worker-configuration.d.ts", "src/**/*.ts"],
 }
