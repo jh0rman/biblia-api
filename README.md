@@ -6,13 +6,13 @@ Es una API que devuelve la Biblia versión **Reina Valera 1909** en formato JSON
 
 ### ¿Cómo usarla?
 
-La API se encuentra en la siguiente dirección: <https://biblia.my.to/book>.
+La API se encuentra en la siguiente dirección: <https://biblia-api.qhar.in/book>.
 
 ## Endpoints
 
 | Método | Endpoint | Descripción |
 | --- | --- | --- |
-| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book](https://biblia.my.to/book) | Devuelve todos los libros de la Biblia. |
+| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book](https://biblia-api.qhar.in/book) | Devuelve todos los libros de la Biblia. |
 
 ### Responses
 
@@ -24,7 +24,7 @@ La API se encuentra en la siguiente dirección: <https://biblia.my.to/book>.
 
 | Método | Endpoint | Descripción |
 | --- | --- | --- |
-| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId](https://biblia.my.to/book/gen) | Devuelve el libro del ID especificado. |
+| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId](https://biblia-api.qhar.in/book/gen) | Devuelve el libro del ID especificado. |
 
 ### Responses
 
@@ -37,7 +37,7 @@ La API se encuentra en la siguiente dirección: <https://biblia.my.to/book>.
 
 | Método | Endpoint | Descripción |
 | --- | --- | --- |
-| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId/chapter](https://biblia.my.to/book/gen/chapter) | Devuelve todos los capítulos del libro del ID especificado. |
+| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId/chapter](https://biblia-api.qhar.in/book/gen/chapter) | Devuelve todos los capítulos del libro del ID especificado. |
 
 ### Responses
 
@@ -50,7 +50,7 @@ La API se encuentra en la siguiente dirección: <https://biblia.my.to/book>.
 
 | Método | Endpoint | Descripción |
 | --- | --- | --- |
-| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId/chapter/:chapterId](https://biblia.my.to/book/gen/chapter/1) | Devuelve el capítulo del ID especificado. |
+| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId/chapter/:chapterId](https://biblia-api.qhar.in/book/gen/chapter/1) | Devuelve el capítulo del ID especificado. |
 
 ### Responses
 
@@ -63,7 +63,7 @@ La API se encuentra en la siguiente dirección: <https://biblia.my.to/book>.
 
 | Método | Endpoint | Descripción |
 | --- | --- | --- |
-| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId/chapter/:chapterId/verse](https://biblia.my.to/book/gen/chapter/1/verse) | Devuelve todos los versículos del capítulo del ID especificado. |
+| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId/chapter/:chapterId/verse](https://biblia-api.qhar.in/book/gen/chapter/1/verse) | Devuelve todos los versículos del capítulo del ID especificado. |
 
 ### Responses
 
@@ -76,7 +76,7 @@ La API se encuentra en la siguiente dirección: <https://biblia.my.to/book>.
 
 | Método | Endpoint | Descripción |
 | --- | --- | --- |
-| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId/chapter/:chapterId/verse/:verseId](https://biblia.my.to/book/gen/chapter/1/verse/1) | Devuelve el versículo de el/los ID especificados. :verseId soporta rangos (ej. 1-3,5). |
+| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/book/:bookId/chapter/:chapterId/verse/:verseId](https://biblia-api.qhar.in/book/gen/chapter/1/verse/1) | Devuelve el versículo de el/los ID especificados. :verseId soporta rangos (ej. 1-3,5). |
 
 ### Responses
 
@@ -90,7 +90,7 @@ La API se encuentra en la siguiente dirección: <https://biblia.my.to/book>.
 
 | Método | Endpoint | Descripción |
 | --- | --- | --- |
-| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/verse/:id](https://biblia.my.to/verse/gen.1.1) | Devuelve el versículo del ID especificado. |
+| ![GET](https://img.shields.io/badge/GET-0D96F6?style=for-the-badge) | [/verse/:id](https://biblia-api.qhar.in/verse/gen.1.1) | Devuelve el versículo del ID especificado. |
 
 ### Responses
 
